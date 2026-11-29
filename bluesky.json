@@ -1,0 +1,17 @@
+---
+layout: null
+---
+{%- comment -%}
+The newest non-aside posts, read by bin/bluesky_post.rb to announce new posts on Bluesky.
+{%- endcomment -%}
+[
+{%- assign n = 0 -%}
+{%- for post in site.posts -%}
+{%- if n >= 10 -%}{%- break -%}{%- endif -%}
+{%- unless post.path contains "_posts/asides/" -%}
+{%- if n > 0 -%},{%- endif %}
+  {"title": {{ post.title | strip_html | jsonify }}, "url": {{ post.url | absolute_url | jsonify }}, "date": {{ post.date | date_to_xmlschema | jsonify }}, "description": {{ post.excerpt | strip_html | normalize_whitespace | truncate: 280 | jsonify }}}
+{%- assign n = n | plus: 1 -%}
+{%- endunless -%}
+{%- endfor %}
+]

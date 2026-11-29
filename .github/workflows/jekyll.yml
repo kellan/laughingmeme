@@ -61,3 +61,11 @@ jobs:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./_site
         cname: laughingmeme.org
+
+    - name: Announce new posts on Bluesky
+      # Never on pull requests: an unmerged post must not be announced.
+      if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+      env:
+        BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+        BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+      run: ruby bin/bluesky_post.rb _site/bluesky.json
