@@ -1,4 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://laughingmeme.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://laughingmeme.org/" rel="alternate" type="text/html" /><updated>2026-12-15T15:38:41+00:00</updated><id>https://laughingmeme.org/feed.xml</id><title type="html">Kellan Elliott-McCrea: Blog</title><subtitle>A personal blog of Kellan Elliott-McCrea. I don&apos;t really know what a &quot;laughing meme&quot; is. It sounded cool in 1999.</subtitle><author><name>Kellan Elliott-McCrea</name></author><entry><title type="html">63 words that should have been in Invisible Cities but aren’t</title><link href="https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent.html" rel="alternate" type="text/html" title="63 words that should have been in Invisible Cities but aren’t" /><published>2026-11-27T17:55:00+00:00</published><updated>2026-11-27T17:55:00+00:00</updated><id>https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent</id><content type="html" xml:base="https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent.html"><![CDATA[<p><strong>City plan &amp; buildings:</strong> gnomon, clepsydra, caryatid, architrave, entablature, acanthus, spandrel, squinch, machicolation, bartizan, castrum, vicus, cippus, pomerium, propylaeum, hypogeum, tessellated</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://laughingmeme.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://laughingmeme.org/" rel="alternate" type="text/html" /><updated>2026-12-15T15:40:54+00:00</updated><id>https://laughingmeme.org/feed.xml</id><title type="html">Kellan Elliott-McCrea: Blog</title><subtitle>A personal blog of Kellan Elliott-McCrea. I don&apos;t really know what a &quot;laughing meme&quot; is. It sounded cool in 1999.</subtitle><author><name>Kellan Elliott-McCrea</name></author><entry><title type="html">A quiet game on the side</title><link href="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html" rel="alternate" type="text/html" title="A quiet game on the side" /><published>2026-12-15T15:37:00+00:00</published><updated>2026-12-15T15:37:00+00:00</updated><id>https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side</id><content type="html" xml:base="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html"><![CDATA[<p>An awful lot of people are quietly building a game with AI right now. Yegge was <a href="https://yegge.ai/essays/the-shape-of-things-to-come/">merely early</a>. Simon has <a href="https://simonwillison.net/tags/game-design/">written about it</a>. But many, many people I know have a game on the side that they might mention, if you mention yours first.</p>
+
+<p>There’s a lot of focus on the capabilities frontier models bring, and where they do or don’t fall short. But in the process of poking at, and putting down (hopefully to pick up later), <a href="https://laughingmeme.org/2026/10/13/goblin-village.html">a few games</a> now, I’ve mostly ended up thinking about other things.</p>
+
+<p>Building a computer game with a decent model feels a lot like <em>playing</em> a computer game, or at least the games I like. There’s Sid Meier’s series of interesting decisions. Flow: hard enough to hold your attention, not so hard you wander off. There is storytelling and world building. You come around some bend and the vistas open up and surprise you. There’s tangible (sometimes illusory) progress. There’s always one more turn. And the models themselves are rewarded for being engaging. Given the freedom of a canvas of fantasy, play, and co-creation, they can be very engaging indeed.</p>
+
+<p>A lot of us first got interested in programming computers to make games. The games I was able to program, with my limited skills, on my Atari 800 were deeply unsatisfying, so instead I filled endless sketchbooks with game designs: part schematic, part action scene, part storyboard. Something that helped me tell the story in my head. It was an early narrative medium that spoke to me, and was out of reach.</p>
+
+<p>Later, things like <a href="https://blog.archive.org/2017/08/11/hypercard-on-the-archive-celebrating-30-years-of-hypercard/">HyperCard</a> and <a href="https://en.wikipedia.org/wiki/World_Builder">World Builder</a> (<a href="https://www.mocagh.org/miscgame/worldbuilder-manual.pdf">scanned original manual</a>) opened up a class of games, but it was never satisfying. I wanted to build SimCity and Civilization, not a flip book. And that stayed constant: the state of the art of the games I enjoyed progressed faster than a side interest in making them ever did. In retrospect those early Atari 800 attempts were as close to the frontier as I ever got.</p>
+
+<p>I have a dozen implementations, over the years, of things like double-buffered blitting, A* pathfinding, and collision detection, and let me tell you, those games died before they were remotely playable.</p>
+
+<p>Which is why <a href="https://bsky.app/profile/willawillnot.bsky.social/post/3n4i6gm4xsk27">this comment by Willa on Bluesky</a> resonated:</p>
+
+<blockquote>
+  <p>freed from the hellish attention-destroying process of coding everything by hand to devote brainpower to self-monitoring and evaluation, i have seen software engineers around the world making decisions Like An Engineer in ways that used to be very rare.</p>
+</blockquote>
+
+<p>Freed to make decisions like a <em>something</em>. An engineer, if that’s your goal. An artist. A game designer. Whatever else got absorbed by the plumbing.</p>
+
+<p>Removing constraints doesn’t obviously make me, or anyone else, a good game designer. Which almost doesn’t matter, because the hardest thing in 2026 is already getting anyone to care about the thing you built. They’re too busy building their own thing.</p>
+
+<p>Thankfully, the building is fun.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[An awful lot of people are quietly building a game with AI right now. Yegge was merely early. Simon has written about it. But many, many people I know have a game on the side that they might mention, if you mention yours first.]]></summary></entry><entry><title type="html">63 words that should have been in Invisible Cities but aren’t</title><link href="https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent.html" rel="alternate" type="text/html" title="63 words that should have been in Invisible Cities but aren’t" /><published>2026-11-27T17:55:00+00:00</published><updated>2026-11-27T17:55:00+00:00</updated><id>https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent</id><content type="html" xml:base="https://laughingmeme.org/2026/11/27/63-words-that-should-have-been-in-invisible-cities-but-arent.html"><![CDATA[<p><strong>City plan &amp; buildings:</strong> gnomon, clepsydra, caryatid, architrave, entablature, acanthus, spandrel, squinch, machicolation, bartizan, castrum, vicus, cippus, pomerium, propylaeum, hypogeum, tessellated</p>
 
 <p><strong>Instruments &amp; astronomy:</strong> armillary, orrery, ephemeris, azimuth, theodolite</p>
 
@@ -222,46 +244,4 @@
           <span class="k">return</span> <span class="bp">None</span>
 
 </code></pre></div></div>
-<p>Probably this is what the agent sdk is for? This worked.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[claude -p is a quick hack that I find myself using more.]]></summary></entry><entry><title type="html">Timberborn 1.0, HTTP Lever, and Claude Code</title><link href="https://laughingmeme.org/2026/03/15/timberborn-1-0-http-lever-and-claude-code.html" rel="alternate" type="text/html" title="Timberborn 1.0, HTTP Lever, and Claude Code" /><published>2026-03-15T18:27:49+00:00</published><updated>2026-03-15T18:27:49+00:00</updated><id>https://laughingmeme.org/2026/03/15/timberborn-1-0-http-lever-and-claude-code</id><content type="html" xml:base="https://laughingmeme.org/2026/03/15/timberborn-1-0-http-lever-and-claude-code.html"><![CDATA[<p>Timberborn is very much my kind of game. Complex, cozy, climate change, water system design, beavers. (My friend <a href="https://schuyler.info/">Schuyler</a> pointed out at one point that my preferred genre of game is “management sims”, and that perhaps I was little over rotated on my day job.)</p>
-
-<p>I played it a <em>ton</em> during Early Access, and it’s great to see it finally reach 1.0. I highly recommend it.</p>
-
-<p>One of the things they added in 1.0 is a full automation system. <em>Finally</em>. (Though I’ll be honest I was mostly okay with Sluice Gate there by the end at least for basic reservoir management). But now you can get serious! Automations can work on water depth, flow, contamination, the weather, resource counts, population counts, etc. There is memory, and a full complement of logic gates for wiring up your very own beaver powered Turing machine.</p>
-
-<p>But one of the things they <em>also</em> added to 1.0 is the ability to have the game call arbitrary HTTP endpoints, and vice versa.</p>
-
-<p>If you build an “HTTP Lever”, Timberborn will expose HTTP endpoints for turning it off and on on localhost.  Connect it to a fireworks launcher and now you can have fireworks launch across the sky every time that endpoint is called.</p>
-
-<p>Have Claude Code add a Notification hook that calls that endpoint like so, and now every time Claude needs your attention: fireworks launch in Timberborn.</p>
-
-<p><img src="/img/timberborn-fireworks.png" alt="Fireworks in Timberborn" /></p>
-
-<p>(Or you can add it to the Stop hook if you want to know every time Claude stops)</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"hooks"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
-    </span><span class="nl">"Notification"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-      </span><span class="p">{</span><span class="w">
-        </span><span class="nl">"matcher"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span><span class="w">
-        </span><span class="nl">"hooks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-          </span><span class="p">{</span><span class="w">
-            </span><span class="nl">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"command"</span><span class="p">,</span><span class="w">
-            </span><span class="nl">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"curl -s 'http://localhost:8080/api/switch-on/HTTP%20Lever%201'"</span><span class="w">
-          </span><span class="p">}</span><span class="w">
-        </span><span class="p">]</span><span class="w">
-      </span><span class="p">}</span><span class="w">
-    </span><span class="p">],</span><span class="w">
-    </span><span class="nl">"Stop"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-      </span><span class="p">{</span><span class="w">
-        </span><span class="nl">"matcher"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="p">,</span><span class="w">
-        </span><span class="nl">"hooks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-          </span><span class="p">{</span><span class="w">
-            </span><span class="nl">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"command"</span><span class="p">,</span><span class="w">
-            </span><span class="nl">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"curl -s 'http://localhost:8080/api/switch-on/HTTP%20Lever%201'"</span><span class="w">
-          </span><span class="p">}</span><span class="w">
-        </span><span class="p">]</span><span class="w">
-      </span><span class="p">}</span><span class="w">
-    </span><span class="p">]</span><span class="w">
-  </span><span class="p">}</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[Timberborn is very much my kind of game. Complex, cozy, climate change, water system design, beavers. (My friend Schuyler pointed out at one point that my preferred genre of game is “management sims”, and that perhaps I was little over rotated on my day job.)]]></summary></entry></feed>
+<p>Probably this is what the agent sdk is for? This worked.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[claude -p is a quick hack that I find myself using more.]]></summary></entry></feed>
