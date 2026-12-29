@@ -3,7 +3,7 @@ title: 'Playtesters wanted for a cozy post-apocalyptic village sim'
 date: '2026-12-29T08:17:00-05:00'
 layout: post
 image: /img/lost-islands-reedbank.jpg
-description: 'Pastoral solarpunk at the end of the world. It’s called Lost Islands, and we’re looking for playtesters.'
+description: 'It’s called Lost Islands, and we’re looking for playtesters. Pastoral solarpunk at the end of the world.'
 ---
 
 ![Reedbank, a small floating island with a golden tree and a stone well, drifting through teal and orange clouds](/img/lost-islands-reedbank.jpg)
@@ -36,7 +36,7 @@ We’d love to know what you think. Particularly interested in where you got stu
 
 Did you find any secrets?
 
-I’m [on Bluesky][bsky], or [email me][email].
+For feedback, I’m [on Bluesky][bsky], you can [email me][email], or there’s a Feedback button built into the game.
 
 [play]: https://lostislands.kellanem.com/
 [math]: https://x.com/__alpoge__/status/2130080183470411888
