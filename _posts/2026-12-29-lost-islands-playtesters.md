@@ -1,5 +1,6 @@
 ---
 title: 'Playtesters wanted for a cozy post-apocalyptic village sim'
+date: '2026-12-29T08:17:00-05:00'
 layout: post
 ---
 
