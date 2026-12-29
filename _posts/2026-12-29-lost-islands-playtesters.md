@@ -2,7 +2,10 @@
 title: 'Playtesters wanted for a cozy post-apocalyptic village sim'
 date: '2026-12-29T08:17:00-05:00'
 layout: post
+image: /img/lost-islands-reedbank.jpg
 ---
+
+![Reedbank, a small floating island with a golden tree and a stone well, drifting through teal and orange clouds](/img/lost-islands-reedbank.jpg)
 
 My unnamed collaborator (my soon-to-be-13-year-old daughter, who has informed me she goes by “2a!” online) and I did not, over the break, [prove the Riemann hypothesis][math], the abc conjecture, or 49 other long-standing open problems in mathematics. But we did the next best thing and built a game.
 
