@@ -3,6 +3,7 @@ title: 'Playtesters wanted for a cozy post-apocalyptic village sim'
 date: '2026-12-29T08:17:00-05:00'
 layout: post
 image: /img/lost-islands-reedbank.jpg
+description: 'Pastoral solarpunk at the end of the world. It’s called Lost Islands, and we’re looking for playtesters.'
 ---
 
 ![Reedbank, a small floating island with a golden tree and a stone well, drifting through teal and orange clouds](/img/lost-islands-reedbank.jpg)
