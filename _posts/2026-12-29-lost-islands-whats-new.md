@@ -7,12 +7,12 @@ image: /img/lost-islands-reedbank.jpg
 
 We’ve made the islands a little easier to understand. See [this morning’s post][post] about our cozy post-apocalyptic village sim.
 
-* Made it clearer when your tenders need your help and when they’re already taking care of things.
-* Added a little more guidance on the first few islands.
-* Made it easier to revisit discoveries in your Journal.
-* Made starving a little less scary (hopefully).
-* Made a few gameplay tweaks to make Silver Mere less confusing.
-* Improved support for playing with a mouse or trackpad, including hover, rotation and keyboard shortcuts.
+* It’s clearer when your tenders need your help and when they’re already taking care of things.
+* There’s a little more guidance on the first few islands.
+* Discoveries are easier to revisit in your Journal.
+* Starving is a little less scary (hopefully).
+* A few gameplay tweaks make Silver Mere less confusing.
+* Better support for playing with a mouse or trackpad. Hover over things to learn more, hold Shift and drag (or right-click and drag) to turn the island, and press Space to pause.
 
 And a handful of small improvements you might notice if you look closely.
 
