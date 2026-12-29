@@ -5,7 +5,7 @@ layout: post
 
 My unnamed collaborator (my soon-to-be-13-year-old daughter, who has informed me she goes by “2a!” online) and I did not, over the break, [prove the Riemann hypothesis][math], the abc conjecture, or 49 other long-standing open problems in mathematics. But we did the next best thing and built a game.
 
-It’s called *Lost Islands*, and we’re looking for playtesters.
+It’s called *Lost Islands*, and [we’re looking for playtesters][play].
 
 A long time ago, people built islands in the sky. Over time, they forgot how to keep them there. One by one, the islands sank into the mists.
 
@@ -27,7 +27,7 @@ And a shoutout to [Yoz][yoz], our very first playtester.
 
 **[Play Lost Islands][play]**
 
-We’d love to know what you think. Particularly interested in where you got stuck, bored, delighted.
+We’d love to know what you think. Particularly interested in where you got stuck, bored, delighted. I’m [on Bluesky][bsky], or [email me][email].
 
 Did you find any secrets?
 
@@ -43,3 +43,5 @@ Did you find any secrets?
 [uros]: https://en.wikipedia.org/wiki/Uru_people#Reed_island_construction
 [skybound]: https://kellanem.com/skybound/
 [yoz]: https://bsky.app/profile/yoz.bsky.social
+[bsky]: https://bsky.app/profile/kellanem.com
+[email]: mailto:kellan@gmail.com
