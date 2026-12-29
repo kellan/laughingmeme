@@ -2,8 +2,11 @@
 title: 'Lost Islands: What’s new in the last 12 hours'
 date: '2026-12-29T17:52:00-05:00'
 layout: post
-image: /img/lost-islands-reedbank.jpg
+image: /img/lost-islands-forgotten-garden.jpg
+description: 'We’ve made the islands a little easier to understand.'
 ---
+
+![The Forgotten Garden, a small floating island with pink blossoming trees, terraced flower beds and a ruined stone arch, drifting through teal and orange clouds](/img/lost-islands-forgotten-garden.jpg)
 
 We’ve made the islands a little easier to understand. See [this morning’s post][post] about our cozy post-apocalyptic village sim.
 
