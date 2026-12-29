@@ -28,9 +28,11 @@ And a shoutout to [Yoz][yoz], our very first playtester.
 
 **[Play Lost Islands][play]**
 
-We’d love to know what you think. Particularly interested in where you got stuck, bored, delighted. I’m [on Bluesky][bsky], or [email me][email].
+We’d love to know what you think. Particularly interested in where you got stuck, bored, delighted.
 
 Did you find any secrets?
+
+I’m [on Bluesky][bsky], or [email me][email].
 
 [play]: https://lostislands.kellanem.com/
 [math]: https://x.com/__alpoge__/status/2130080183470411888
