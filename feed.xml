@@ -1,4 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://laughingmeme.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://laughingmeme.org/" rel="alternate" type="text/html" /><updated>2026-12-29T13:17:36+00:00</updated><id>https://laughingmeme.org/feed.xml</id><title type="html">Kellan Elliott-McCrea: Blog</title><subtitle>A personal blog of Kellan Elliott-McCrea. I don&apos;t really know what a &quot;laughing meme&quot; is. It sounded cool in 1999.</subtitle><author><name>Kellan Elliott-McCrea</name></author><entry><title type="html">A quiet game on the side</title><link href="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html" rel="alternate" type="text/html" title="A quiet game on the side" /><published>2026-12-15T15:37:00+00:00</published><updated>2026-12-15T15:37:00+00:00</updated><id>https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side</id><content type="html" xml:base="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html"><![CDATA[<p>An awful lot of people are quietly building a game with AI right now. Yegge was <a href="https://yegge.ai/essays/the-shape-of-things-to-come/">merely early</a>. Simon has <a href="https://simonwillison.net/tags/game-design/">written about it</a>. But many, many people I know have a game on the side that they might mention, if you mention yours first.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="https://laughingmeme.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://laughingmeme.org/" rel="alternate" type="text/html" /><updated>2026-12-29T13:24:53+00:00</updated><id>https://laughingmeme.org/feed.xml</id><title type="html">Kellan Elliott-McCrea: Blog</title><subtitle>A personal blog of Kellan Elliott-McCrea. I don&apos;t really know what a &quot;laughing meme&quot; is. It sounded cool in 1999.</subtitle><author><name>Kellan Elliott-McCrea</name></author><entry><title type="html">Playtesters wanted for a cozy post-apocalyptic village sim</title><link href="https://laughingmeme.org/2026/12/29/lost-islands-playtesters.html" rel="alternate" type="text/html" title="Playtesters wanted for a cozy post-apocalyptic village sim" /><published>2026-12-29T13:17:00+00:00</published><updated>2026-12-29T13:17:00+00:00</updated><id>https://laughingmeme.org/2026/12/29/lost-islands-playtesters</id><content type="html" xml:base="https://laughingmeme.org/2026/12/29/lost-islands-playtesters.html"><![CDATA[<p>My unnamed collaborator (my soon-to-be-13-year-old daughter, who has informed me she goes by “2a!” online) and I did not, over the break, <a href="https://x.com/__alpoge__/status/2130080183470411888">prove the Riemann hypothesis</a>, the abc conjecture, or 49 other long-standing open problems in mathematics. But we did the next best thing and built a game.</p>
+
+<p>It’s called <em>Lost Islands</em>, and <a href="https://lostislands.kellanem.com/">we’re looking for playtesters</a>.</p>
+
+<p>A long time ago, people built islands in the sky. Over time, they forgot how to keep them there. One by one, the islands sank into the mists.</p>
+
+<p>You lead a small salvage crew (think <em>Firefly</em>) called the tenders. They’re slowly rediscovering how to bring the islands back.</p>
+
+<p>Pastoral solarpunk at the end of the world.</p>
+
+<p>It’s an ode to the cozy games we both love. <a href="https://www.pomelogames.com/"><em>Outlanders 1 and 2</em></a> and <a href="https://timberborn.com/"><em>Timberborn</em></a> most obviously, but also <a href="https://www.monumentvalleygame.com/"><em>Monument Valley</em></a>, <a href="https://www.strangehorticulture.com/"><em>Strange Horticulture</em></a>, <a href="https://freelives.net/games/dressmaker/"><em>Dressmaker</em></a>, <a href="https://www.stardewvalley.net/"><em>Stardew Valley</em></a>, <a href="https://www.townscapergame.com/"><em>Townscaper</em></a>, and others.</p>
+
+<p>It draws heavily on recent conversations we’ve had about the <a href="https://en.wikipedia.org/wiki/Uru_people#Reed_island_construction">floating reed islands of Lake Titicaca</a>, and of course on <a href="https://kellanem.com/skybound/"><em>Skybound</em></a>, our first attempt at making a game about floating islands. (Meanwhile, I’ve put my goblin village management sim on hold. Too much like the day job.)</p>
+
+<p>If a casual, cozy village-building puzzle game about feeding people, repairing ancient machinery, restoring ecosystems, and occasionally discovering that the people you’ve been so carefully managing have found something better to do with their afternoon sounds like your kind of thing, you might enjoy it.</p>
+
+<p>We’ve built eight islands so far, with another three in development, including one with giant krakens in a landscape reminiscent of the Scottish Highlands and one entirely devoted to tea.</p>
+
+<p>It runs in your browser, so there’s nothing to install, though so far we’ve only tested it in Safari on iPhones and iPads.</p>
+
+<p>And a shoutout to <a href="https://bsky.app/profile/yoz.bsky.social">Yoz</a>, our very first playtester.</p>
+
+<p><strong><a href="https://lostislands.kellanem.com/">Play Lost Islands</a></strong></p>
+
+<p>We’d love to know what you think. Particularly interested in where you got stuck, bored, delighted. I’m <a href="https://bsky.app/profile/kellanem.com">on Bluesky</a>, or <a href="mailto:kellan@gmail.com">email me</a>.</p>
+
+<p>Did you find any secrets?</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[My unnamed collaborator (my soon-to-be-13-year-old daughter, who has informed me she goes by “2a!” online) and I did not, over the break, prove the Riemann hypothesis, the abc conjecture, or 49 other long-standing open problems in mathematics. But we did the next best thing and built a game.]]></summary></entry><entry><title type="html">A quiet game on the side</title><link href="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html" rel="alternate" type="text/html" title="A quiet game on the side" /><published>2026-12-15T15:37:00+00:00</published><updated>2026-12-15T15:37:00+00:00</updated><id>https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side</id><content type="html" xml:base="https://laughingmeme.org/2026/12/15/a-quiet-game-on-the-side.html"><![CDATA[<p>An awful lot of people are quietly building a game with AI right now. Yegge was <a href="https://yegge.ai/essays/the-shape-of-things-to-come/">merely early</a>. Simon has <a href="https://simonwillison.net/tags/game-design/">written about it</a>. But many, many people I know have a game on the side that they might mention, if you mention yours first.</p>
 
 <p>There’s a lot of focus on the capabilities frontier models bring, and where they do or don’t fall short. But in the process of poking at, and putting down (hopefully to pick up later), <a href="https://laughingmeme.org/2026/10/13/goblin-village.html">a few games</a> now, I’ve mostly ended up thinking about other things.</p>
 
@@ -205,43 +231,4 @@
 
 <p>Started building a fun toy while we waited on the tarmac at JFK: a <a href="https://garden.exe.xyz/">garden of generative coding techniques</a> (in an older sense of the word).</p>
 
-<p>And then I had it check out my blog repo, new my new post script, and I transcribed this blog post while getting a break from the sun. Fun.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[The question I asked myself (and the private Slack channel): is ensuring that I have a phone based approach to agentic coding while I’m on vacation healthy because I’m ensuring that I’m not on the computer, a phone is less instrusive, or extremely unhealthy, because you know (gestures broadly) the whole being on vacation thing.]]></summary></entry><entry><title type="html">Hack: claude -p</title><link href="https://laughingmeme.org/2026/03/20/hack-claude-p.html" rel="alternate" type="text/html" title="Hack: claude -p" /><published>2026-03-20T11:49:53+00:00</published><updated>2026-03-20T11:49:53+00:00</updated><id>https://laughingmeme.org/2026/03/20/hack-claude-p</id><content type="html" xml:base="https://laughingmeme.org/2026/03/20/hack-claude-p.html"><![CDATA[<p><code class="language-plaintext highlighter-rouge">claude -p</code> is a quick hack that I find myself using more.</p>
-
-<p>Calling one of the various LLM APIs is easy. But requires key management. For me on a personal project that’s no big deal. In a work context it’s less trivial. But I’m working in <code class="language-plaintext highlighter-rouge">claude</code>, which means I have a tool talking to a LLM API running already all the time, that already has not only an API key, but also an allocated budget that is being managed around making me more productive. Much easier if all my LLM based productivity is spend hits a single line item.</p>
-
-<p>E.g. a quick script to classify Github PRs has a section like:</p>
-
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  <span class="k">return</span> <span class="sa">f</span><span class="s">"""You are classifying GitHub pull requests for an engineering team.
-
-  PRODUCT AREAS (choose exactly one per PR):
-  </span><span class="si">{</span><span class="n">area_lines</span><span class="si">}</span><span class="s">
-
-  WORK TYPES (choose exactly one per PR):
-  </span><span class="si">{</span><span class="n">work_type_lines</span><span class="si">}</span><span class="s">
-
-  For each PR, return a JSON array with these fields:
-  - pr_id, product_area, work_type, confidence, keywords
-
-  Return ONLY the JSON array. No prose, no markdown fences.
-
-  PULL REQUESTS:
-  </span><span class="si">{</span><span class="n">prs_text</span><span class="si">}</span><span class="s">"""</span>
-</code></pre></div></div>
-
-<p>And the call itself:</p>
-
-<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code>  <span class="k">def</span> <span class="nf">_call_claude</span><span class="p">(</span><span class="n">prompt</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span> <span class="o">|</span> <span class="bp">None</span><span class="p">:</span>
-      <span class="k">try</span><span class="p">:</span>
-          <span class="n">result</span> <span class="o">=</span> <span class="n">subprocess</span><span class="p">.</span><span class="n">run</span><span class="p">(</span>
-              <span class="p">[</span><span class="s">'claude'</span><span class="p">,</span> <span class="s">'-p'</span><span class="p">,</span> <span class="s">'--output-format'</span><span class="p">,</span> <span class="s">'text'</span><span class="p">],</span>
-              <span class="nb">input</span><span class="o">=</span><span class="n">prompt</span><span class="p">,</span>
-              <span class="n">capture_output</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span>
-              <span class="n">text</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span>
-              <span class="n">timeout</span><span class="o">=</span><span class="mi">300</span><span class="p">,</span>
-          <span class="p">)</span>
-          <span class="k">return</span> <span class="n">result</span><span class="p">.</span><span class="n">stdout</span><span class="p">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">if</span> <span class="n">result</span><span class="p">.</span><span class="n">returncode</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="bp">None</span>
-      <span class="k">except</span> <span class="p">(</span><span class="n">subprocess</span><span class="p">.</span><span class="n">TimeoutExpired</span><span class="p">,</span> <span class="nb">FileNotFoundError</span><span class="p">):</span>
-          <span class="k">return</span> <span class="bp">None</span>
-
-</code></pre></div></div>
-<p>Probably this is what the agent sdk is for? This worked.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[claude -p is a quick hack that I find myself using more.]]></summary></entry></feed>
+<p>And then I had it check out my blog repo, new my new post script, and I transcribed this blog post while getting a break from the sun. Fun.</p>]]></content><author><name>Kellan Elliott-McCrea</name></author><summary type="html"><![CDATA[The question I asked myself (and the private Slack channel): is ensuring that I have a phone based approach to agentic coding while I’m on vacation healthy because I’m ensuring that I’m not on the computer, a phone is less instrusive, or extremely unhealthy, because you know (gestures broadly) the whole being on vacation thing.]]></summary></entry></feed>
