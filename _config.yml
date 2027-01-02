@@ -60,6 +60,7 @@ exclude:
    - vendor
    - lib
    - bin
+   - blogmarks/  # cloned in by the deploy workflow, which copies its pages to /links/ itself
 #   - node_modules/
 #   - vendor/bundle/
 #   - vendor/cache/
