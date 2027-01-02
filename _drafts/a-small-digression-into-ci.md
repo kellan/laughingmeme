@@ -19,7 +19,7 @@ On [can a model decide which tests matter?][testing]:
 
 > What shipped was not the LLM from the experiment. Agents implemented a small, local, multi-label nearest-neighbor classifier in Node.
 
-And in [Whetstone][whetstone], on the compute, they prototyped Fly Machines, Sprites, Cloudflare Workers and Blacksmith, before settling on Blacksmith for interactive sessions and Sprites for background work (and after investigating some potential test flakes, which turned out to flake on the old runners too). The full suite went from a bit over 9 minutes to a bit over 3.
+And in [Whetstone][whetstone], on the compute, they prototyped Fly Machines, Sprites, Cloudflare Workers and Blacksmith, before settling on Blacksmith, with Sprites looking interesting for background work (and after investigating some potential test flakes, which turned out to flake on the old runners too). The full suite went from a bit over 9 minutes to a bit over 3.
 
 [post]: https://laughingmeme.org/2026/12/29/lost-islands-playtesters.html
 [play]: https://lostislands.kellanem.com/
